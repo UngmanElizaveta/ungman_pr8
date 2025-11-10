@@ -1,0 +1,3 @@
+﻿  pr8_sistemnoe.cpp
+C:\pr31_ungman\pr8_sistemnoe\pr8_sistemnoe.cpp(87,61): warning C4312: приведение типов: преобразование из "int" в "void *" большего размера
+  pr8_sistemnoe.vcxproj -> C:\pr31_ungman\pr8_sistemnoe\x64\Debug\pr8_sistemnoe.exe
